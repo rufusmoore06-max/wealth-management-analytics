@@ -30,3 +30,13 @@ the real closing price on the day it was bought.
 Whether two funds are "substantially identical" is a judgment call that each
 firm decides for itself. The $3,000 yearly limit on deducting net losses
 against ordinary income is noted but not tracked across years.
+
+## Results
+
+![Allocation drift](output/drift.png)
+
+US large cap has drifted to 51% against a 42% target, and bonds have fallen to 16% against 24%. Both are outside the bands, so the account needs a rebalance.
+
+![Tax lots](output/lots.png)
+
+Two long-term Treasury lots (TLT) hold $12K of losses, worth about $3,400 in tax savings if harvested. The rebalance sells the least-taxed lots first, realizing about $8K of long-term gains for roughly $2,200 in tax, and buys VGLT instead of TLT so the harvested loss isn't cancelled by the wash-sale rule.

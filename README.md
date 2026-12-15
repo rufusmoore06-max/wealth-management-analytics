@@ -19,6 +19,13 @@ Each project answers a question a client would ask.
 The projects connect. Project 2's recommended portfolio feeds the backtest in
 Project 6. The same household numbers in `common/household.py` drive all six.
 
+## Headline results (real prices through Nov 2026)
+- **Retirement:** 64% chance the Carters' plan lasts to 95; about $112K a year of spending gets them to 90%.
+- **Portfolio:** Moderate profile, 10% volatility target, 5.9% expected return.
+- **Performance:** 8.1% a year time-weighted since 2021, against 7.5% for the benchmark.
+- **Taxes:** $12K of harvestable losses; filling the 12% bracket with Roth conversions adds about $108K for heirs.
+- **Stress test:** the Carter model fell 35% in 2008 against 51% for the S&P 500.
+
 ## Run it
 
 ```bash

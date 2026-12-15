@@ -30,3 +30,15 @@ stocks and 40% US bonds.
 Follow [POWERBI_STEPS.md](POWERBI_STEPS.md). Power BI Desktop runs on Windows
 only. On a Mac, use a Windows PC (many campus computer labs have Power BI)
 or a Windows virtual machine, or build the same pages in Tableau, which runs on Mac.
+
+## Results
+
+From January 2021 to November 2026 the household grew from $865K to $1.91M, including $409K of net contributions.
+
+| Measure | Yearly |
+|---|---|
+| Time-weighted return | 8.10% |
+| Benchmark (45/15/40) | 7.53% |
+| Money-weighted return | 8.38% |
+
+The portfolio beat its benchmark by about 0.6 points a year. The money-weighted return is higher than the time-weighted one because the Carters kept adding money through a rising market.

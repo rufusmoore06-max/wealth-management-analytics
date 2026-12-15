@@ -30,3 +30,13 @@ sensitivity chart shows how much each $10K of spending costs in success rate.
 Taxes aren't modeled here (Project 5 handles them), so treat spending as
 pre-tax. Returns are independent from year to year, which understates
 long bear markets.
+
+## Results
+
+![Fan chart](output/fan_chart.png)
+
+The plan as written succeeds in 64% of 10,000 simulated futures. The median path reaches $3.15M (today's dollars) at 62, but in the failing paths the money runs out around 84.
+
+![Spending sensitivity](output/spending_sensitivity.png)
+
+Cutting retirement spending to about $112K a year raises the success rate to 90%. If returns come in lower (stocks 5%, bonds 3.5%), the original plan drops to 37%.

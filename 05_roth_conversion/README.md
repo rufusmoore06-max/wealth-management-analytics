@@ -30,3 +30,19 @@ deduction, and the 0%/15%/20% capital gains thresholds. The model works in
 today's dollars because brackets are indexed to inflation. Left out: the exact
 Social Security taxation formula (85% assumed), Medicare IRMAA surcharges and
 the NIIT.
+
+## Results
+
+![Strategy comparison](output/strategy_comparison.png)
+
+| Strategy | Lifetime tax | Converted | After-tax legacy vs. no conversions |
+|---|---|---|---|
+| No conversions | $669K | $0 | baseline |
+| Fill 12% bracket | $664K | $949K | +$108K |
+| Fill 22% bracket | $661K | $1.69M | -$53K |
+| Fill 24% bracket | $680K | $1.99M | -$173K |
+| Fill 32% bracket | $723K | $2.03M | -$292K |
+
+![Tax timing](output/tax_timing.png)
+
+Modest conversions up to the top of the 12% bracket win. They shrink the RMDs that would otherwise push the Carters into higher brackets after 75. Converting more means paying 22% or more plus state tax now to avoid rates that turn out no higher later.
