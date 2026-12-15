@@ -1,0 +1,8 @@
+ticker,security_name,asset_class,target_weight
+SPY,US Large Cap,Equity,0.42
+EFA,Intl Developed,Equity,0.15
+EEM,Emerging Markets,Equity,0.05
+VNQ,US REITs,Real Assets,0.04
+AGG,US Agg Bonds,Fixed Income,0.24
+TLT,Long Treasuries,Fixed Income,0.05
+GLD,Gold,Real Assets,0.05

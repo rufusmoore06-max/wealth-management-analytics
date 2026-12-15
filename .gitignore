@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# Price cache is rebuilt automatically
+data/*.csv
+# Project 3 data tables are rebuilt by build_dataset.py; keep the .pbix out of git if it gets large
+*.pbix
+setup_log.txt

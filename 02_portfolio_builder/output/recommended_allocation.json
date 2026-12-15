@@ -1,0 +1,21 @@
+{
+  "profile": {
+    "tolerance_score": 56.25,
+    "capacity_score": 62.5,
+    "final_score": 56.25,
+    "limited_by": "tolerance",
+    "profile": "Moderate",
+    "equity": 0.6,
+    "target_vol": 0.1
+  },
+  "allocation": {
+    "SPY": 0.2082,
+    "EFA": 0.2424,
+    "EEM": 0.1335,
+    "AGG": 0.3389,
+    "TLT": 0.0771
+  },
+  "expected_return": 0.059227770165503874,
+  "volatility": 0.10000000000000461,
+  "sharpe": 0.21227770165502896
+}

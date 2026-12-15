@@ -1,0 +1,4 @@
+account_id,account_name,account_type,tax_treatment,owner
+A1,Alex 401(k),401(k),Tax-deferred,Alex
+A2,Jordan Roth IRA,Roth IRA,Tax-free,Jordan
+A3,Joint Brokerage,Taxable,Taxable,Joint
